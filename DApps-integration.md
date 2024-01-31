@@ -1,0 +1,71 @@
+# DApps integration
+
+## How can I connect my wallet to a dApp?
+Umami uses [Beacon](https://www.walletbeacon.io/) to communicate with other dApps.
+
+There are two ways to sync through it. We'll use objkt.com for the demo.
+
+### Using a deeplink
+That's the simplest way
+1. Open the page and click on the login icon
+<img width="1729" alt="Screenshot 2024-01-31 at 13 17 51" src="https://github.com/trilitech/umami-v2/assets/129749432/0a97703a-8fe0-4926-920f-8c4f70133923">
+
+2. It will open the beacon connect modal window. Though it might not have Umami listed yet. Please click on "Show more" for more options
+<img width="900" alt="Screenshot 2024-01-31 at 13 17 55" src="https://github.com/trilitech/umami-v2/assets/129749432/d01f2194-6d73-47da-a6b8-dcfbac062661">
+
+3. Click on the Umami icon
+<img width="582" alt="Screenshot 2024-01-31 at 13 18 05 2" src="https://github.com/trilitech/umami-v2/assets/129749432/16f02399-4671-4d54-8375-813b4d00f944"> 
+
+4. Now click the "Open desktop icon" button 
+<img width="523" alt="Screenshot 2024-01-31 at 13 32 43" src="https://github.com/trilitech/umami-v2/assets/129749432/81f2ee05-8411-49f6-9c4f-182a3adbd843">
+
+5. It will open a separate tab in your browser asking whether it can open the app. Please click the "Open Umami" button
+<img width="593" alt="Screenshot 2024-01-31 at 13 32 51" src="https://github.com/trilitech/umami-v2/assets/129749432/fafbc419-a4a4-49f2-9d8c-af9d94f3c44e">
+
+6. After that, you'll see the permission request modal, just fill the form in with all the required data and click the "Grant" button 
+<img width="534" alt="Screenshot 2024-01-31 at 13 20 39" src="https://github.com/trilitech/umami-v2/assets/129749432/e3c73432-bc25-45a3-bf83-0024e6dc9d4a">
+
+7. The dApp will ask you to sign some payload to verify you're the account holder
+<img width="491" alt="Screenshot 2024-01-31 at 13 40 57" src="https://github.com/trilitech/umami-v2/assets/129749432/dd7feeb2-7e7b-4607-a5e6-9efe2aeb3a0a">
+
+### QR Code
+1. Open the page and click on the login icon
+<img width="1729" alt="Screenshot 2024-01-31 at 13 17 51" src="https://github.com/trilitech/umami-v2/assets/129749432/0a97703a-8fe0-4926-920f-8c4f70133923">
+
+2. It will open the beacon connect modal window. Please click on "Show more" for more options
+<img width="900" alt="Screenshot 2024-01-31 at 13 17 55" src="https://github.com/trilitech/umami-v2/assets/129749432/d01f2194-6d73-47da-a6b8-dcfbac062661">
+
+3. Click the "Show QR" button
+<img width="582" alt="Screenshot 2024-01-31 at 13 18 05" src="https://github.com/trilitech/umami-v2/assets/129749432/b9f42a3c-9ec8-4c52-b67b-06babf008cc4">
+
+4. Click the "Beacon" button
+<img width="565" alt="Screenshot 2024-01-31 at 13 20 26" src="https://github.com/trilitech/umami-v2/assets/129749432/7f1448b2-e78c-4812-a20c-d6c71ad34a89">
+
+5. Click on the QR to copy it
+
+6. Now you need to open the app, go to the Settings page, click on the dApps menu item, and then click the "Paste a peer request code button"
+<img width="1270" alt="Screenshot 2024-01-31 at 13 20 05" src="https://github.com/trilitech/umami-v2/assets/129749432/f868e27f-5c48-4bb3-a3e6-4932c7640dcf">
+
+7. After that, you'll see the permission request modal, just fill the form in with all the required data and click the "Grant" button 
+<img width="534" alt="Screenshot 2024-01-31 at 13 20 39" src="https://github.com/trilitech/umami-v2/assets/129749432/e3c73432-bc25-45a3-bf83-0024e6dc9d4a">
+
+8. The dApp will ask you to sign some payload to verify you're the account holder
+<img width="491" alt="Screenshot 2024-01-31 at 13 40 57" src="https://github.com/trilitech/umami-v2/assets/129749432/dd7feeb2-7e7b-4607-a5e6-9efe2aeb3a0a">
+
+
+## Existing integrations
+
+
+## Caution!
+Please always check what you are signing. We cannot anyhow verify the dApps you're using. Please make sure you check the request payload and use only the trustworthy dApps. You can find the request payload here
+<img width="500" alt="Screenshot 2024-01-31 at 13 39 44" src="https://github.com/trilitech/umami-v2/assets/129749432/fe0abca8-37c6-4ccf-9cf1-8552821990b3">
+
+
+## Troubleshooting
+If anything went wrong, need not to worry.
+You can restart the app the, refresh the browser page with the dApp, and start the process once again.
+
+If you accidentally closed the permission request modal, but the dApp is listed in the dApps drawer, just click the "Trash" button and start the process again
+ 
+
+
