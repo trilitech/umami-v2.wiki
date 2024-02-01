@@ -42,7 +42,9 @@ You can also execute the operations listed above in a **batch**
 **<ins>Note</ins>:** Receiving tez and tokens does not require the agreement of the multisig approvers, anybody can send assets to the contract.
 
 ## How to create a Multisig?
-Just click the "Create new multisig" button on the accounts page and follow the instruction
+Just click the "Create new multisig" button on the accounts page and follow the instructions.
+
+Once the contract has been originated, all approvers will see a new Multisig account on their accounts page. It is loaded automatically. 
 
 **<ins>Note</ins>:** Please make sure to fill it in correctly because you cannot remove a Multisig. Right now, Umami doesn't support any amendments to the **threshold** or the **approvers list** either.
 
