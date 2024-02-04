@@ -1,5 +1,3 @@
-# Account types
-
 ## Mnemonic account
 
 It's an account that was derived from a mnemonic (or seed phrase) often consisting of 12, 15, 18, 24 words. Alongside the mnemonic itself we need a derivation path pattern in order to build (derive) a secret key. At the moment, Umami supports these derivation path patterns:
