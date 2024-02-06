@@ -8,6 +8,8 @@ Multisigs also divide responsibility for contract execution and key management b
 
 Multisigs behave similarly to implicit accounts, except that they implement an M-of-N requirement. M of N (where M ≤ N, and N ≥ 1) represents the threshold of the wallet, with M being the required number of signatures or keys to execute actions and N being the total number of signatures or keys involved. For instance, a 2 out of 4 multisig requires two out of four possible valid signatures. This means the funds are still retrievable even if two signatures are lost. It also means that the majority of key-holders must agree and sign in order for the contract to execute actions.
 
+All multisig accounts use the same contract code which you can find [here](https://github.com/SamREye/tezos-multisig-managed-onchain/tree/main).
+
 ## Glossary
 1. Proposer - a person who is:
    - listed as one of proposers in the Multisig
