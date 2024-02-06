@@ -52,14 +52,14 @@ When you upload the CSV file to the app you'll select the sender for the operati
 
 #### Simple Tez Transaction
 
-As per the [specification](#Formal Specification)'s `teztx` definition, the base-token tez transaction requires:
+As per the [specification](#formal-specification)'s `teztx` definition, the base-token tez transaction requires:
 
 1. a tz(1|2|3) or KT1 address as the intended destination; and
 2. the amount of tez to send
 
 #### Token Transaction
 
-As per the [specification](#Formal Specification)'s `tokentx` definition, a token transaction requires:
+As per the [specification](#formal-specification)'s `tokentx` definition, a token transaction requires:
 
 1. a tz(1|2|3) or KT1 address as the intended destination;
 2. the amount of token to send;
