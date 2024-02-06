@@ -1,14 +1,14 @@
 # How to
 
-Most likely, when you onboarded with another wallet you either used social auth, ledger, or mnemonic to derive your account. Please check out the account types section of the Wiki.
+Most likely, when you onboarded with another wallet you either used social auth, ledger, or mnemonic to derive your account. Please check out [the account types section](https://github.com/trilitech/umami-v2/wiki/Account-types) of the Wiki.
 
-For mnemonic, please use the "Import with Seed Phrase" section of the onboarding. Just enter your mnemonic and make sure that the derivation path matches.
+- For mnemonic, please use the "Import with Seed Phrase" section of the onboarding. Enter your mnemonic and make sure that the derivation path matches.
 
-For ledger, just select the correct derivation path.
+- For ledger, select the correct derivation path.
 
-For secret key accounts, just paste your secret key.
+- For secret key accounts, paste your secret key.
 
-For social accounts, just onboard with social auth.
+- For social accounts, onboard with social auth.
 
 # Examples with other wallets
 
