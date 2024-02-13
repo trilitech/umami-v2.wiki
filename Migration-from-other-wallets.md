@@ -13,7 +13,7 @@ Most likely, when you onboarded with another wallet you either used social auth,
 # Examples
 
 ## Galleon
-You have an option to export your secret key.
+You have an option to export your `secret key`.
 
 <details>
   <summary>1. Click on the "key" icon next to your account</summary>
@@ -31,7 +31,7 @@ You have an option to export your secret key.
 
 ## Kukai
 
-1. Simply onboard with the social account you use in Kukai 🙂 
+1. Simply onboard with the `social` account you use in Kukai 🙂 
 
 ## Temple
 
