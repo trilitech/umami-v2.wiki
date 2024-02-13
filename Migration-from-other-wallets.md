@@ -71,7 +71,7 @@ The process is similar for both. We'll go through the mnemonic one:
 </details>
 
 <details>
-  <summary>6. On the derivation path step select the same one that was used for Temple account. Replace the "<account_index>" with "?".</summary>
+  <summary>6. On the derivation path step select the same one that was used for Temple account. Replace the `< account_index >` with `?`.</summary>
 <img width="459" alt="Screenshot 2024-02-04 at 14 36 59" src="https://github.com/trilitech/umami-v2/assets/129749432/6b3537e3-4710-4617-b9b5-18b2cf5700e3">
 <img width="515" alt="Screenshot 2024-02-04 at 14 40 51" src="https://github.com/trilitech/umami-v2/assets/129749432/9951dbcd-3195-4822-80d2-497fdf4cc7e8">
 </details>
