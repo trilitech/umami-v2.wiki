@@ -1,14 +1,16 @@
 # How to
 
-Most likely, when you onboarded with another wallet you either used social auth, ledger, or mnemonic to derive your account. Please check out [the account types section](https://github.com/trilitech/umami-v2/wiki/Account-types) of the Wiki.
+Most likely, when you onboarded with another wallet you either used `social` authentication, `ledger`, or `mnemonic (seed phrase)` to derive your account. All of these are fully supported by Umami wallet.
 
-- For mnemonic, please use the "Import with Seed Phrase" section of the onboarding. Enter your mnemonic and make sure that the derivation path matches.
+Check out [the account types section](https://github.com/trilitech/umami-v2/wiki/Account-types) of the Wiki to learn more about different account types.
 
-- For ledger, select the correct derivation path.
+### For `social` accounts
+- Onboard with Google social authentication, using the same account.
 
-- For secret key accounts, paste your secret key.
-
-- For social accounts, onboard with social auth.
+### For `mnemonic (seed phrase)`, `ledger` or `secret key` accounts
+- Opt for "I already have a wallet" from the onboarding menu. 
+- Then, proceed to select the relevant section of the onboarding menu and follow the steps.
+- Make sure to select the same derivation path you used previously with this account
 
 # Examples
 
@@ -35,7 +37,9 @@ You have an option to export your `secret key`.
 
 ## Temple
 
-You can port your Temple account to either `seed phrase` or the `secret key` Umami account. Both will require you to set a password, but only the `seed phrase` will give you the option to derive more than 1 accounts out of the same seed phrase (mnemonic). 
+You can migrate your Temple account to either a `seed phrase` or a `secret key` Umami account. 
+
+In both cases you'll need to set a password. However, only the `seed phrase` option allows you to derive more than 1 account out of the same seed phrase (mnemonic). 
 
 The process is similar for both. We'll go through the mnemonic one:
 
@@ -67,7 +71,7 @@ The process is similar for both. We'll go through the mnemonic one:
 </details>
 
 <details>
-  <summary>6. On the derivation path step please select the one that was on the reveal seed phrase page in Temple. Replace the `<account_index>` with `?`.</summary>
+  <summary>6. On the derivation path step select the same one that was used for Temple account. Replace the `account_index` with `?'`.</summary>
 <img width="459" alt="Screenshot 2024-02-04 at 14 36 59" src="https://github.com/trilitech/umami-v2/assets/129749432/6b3537e3-4710-4617-b9b5-18b2cf5700e3">
 <img width="515" alt="Screenshot 2024-02-04 at 14 40 51" src="https://github.com/trilitech/umami-v2/assets/129749432/9951dbcd-3195-4822-80d2-497fdf4cc7e8">
 </details>
