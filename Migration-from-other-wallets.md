@@ -9,7 +9,7 @@ Check out [the account types section](https://github.com/trilitech/umami-v2/wiki
 
 ### For `mnemonic (seed phrase)`, `ledger` or `secret key` accounts
 - Opt for "I already have a wallet" from the onboarding menu. 
-- Then, proceed to select the relevant section of the onboarding menu and follow the steps.
+- Then, select the relevant section of the onboarding menu and follow the steps.
 - Make sure to select the same derivation path you used previously with this account
 
 # Examples
