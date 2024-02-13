@@ -22,7 +22,7 @@ If you suspect that your password may have been compromised or leaked, it's impe
 3) Follow the instructions on your screen.
 
 ## I forgot my password
-Unfortunately, if you forgot your password we cannot assist you to recover or reset it. 
+Unfortunately, if you forgot your password we cannot assist you to recover it. 
 
 - Your `ledger` and `social` accounts do not rely on Umami app password, so you can still use them within the Umami app.
 - Access to your  `mnemonic` / `secret key` accounts can be restored if you have access to your mnemonic phrases and secret keys.
