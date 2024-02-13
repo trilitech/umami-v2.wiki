@@ -4,10 +4,10 @@ Most likely, when you onboarded with another wallet you either used `social` aut
 
 Check out [the account types section](https://github.com/trilitech/umami-v2/wiki/Account-types) of the Wiki to learn more about different account types.
 
-### For `social` accounts
+## Migrate `social` accounts
 - Onboard with Google social authentication, using the same account.
 
-### For `mnemonic (seed phrase)`, `ledger` or `secret key` accounts
+## Migrate `mnemonic (seed phrase)`, `ledger` or `secret key` account
 - Opt for "I already have a wallet" from the onboarding menu. 
 - Then, select the relevant section of the onboarding menu and follow the steps.
 - Make sure to select the same derivation path you used previously with this account
