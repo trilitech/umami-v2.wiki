@@ -18,9 +18,9 @@ This allows you to access decentralized services and applications directly from 
 ## How can I connect my wallet to a dApp?
 Umami uses [Beacon](https://www.walletbeacon.io/) to communicate with other dApps.
 
-There are two ways to sync through it. We'll use objkt.com for the demo.
+There are two ways to sync through it. We'll use [objkt.com](objkt.com) for the demo.
 
-### Using a deeplink
+### Connect using a deeplink
 That's the simplest way
 
 <details>
@@ -58,7 +58,7 @@ That's the simplest way
 <img width="491" alt="Screenshot 2024-01-31 at 13 40 57" src="https://github.com/trilitech/umami-v2/assets/129749432/dd7feeb2-7e7b-4607-a5e6-9efe2aeb3a0a">
 </details>
 
-### QR Code
+### Connect with QR Code
 <details>
   <summary>1. Open dApp web page and click on the login icon</summary>
 <img width="1729" alt="Screenshot 2024-01-31 at 13 17 51" src="https://github.com/trilitech/umami-v2/assets/129749432/0a97703a-8fe0-4926-920f-8c4f70133923">
