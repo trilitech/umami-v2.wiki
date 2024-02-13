@@ -98,9 +98,6 @@ That's the simplest way
 </details>
 
 
-## Existing integrations
-
-
 ## Troubleshooting
 If something goes wrong during the connection, there is no need to worry.
 
