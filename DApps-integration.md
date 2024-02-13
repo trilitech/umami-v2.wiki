@@ -4,7 +4,7 @@ You can connect various decentralized applications (dApps) to your Umami wallet.
 
 This allows you to access decentralized services and applications directly from within your wallet app without switching between multiple platforms.
 
-#### Caution! Umami cannot verify dApps you're using!
+### Caution! Umami cannot verify dApps you're using!
 - use only the trustworthy dApps
 - always check what you are signing
 - make sure you check the request payload
