@@ -106,7 +106,7 @@ To start the process again you can:
 - restart the app
 - refresh the dApp web page
 
-For instance, if you accidentally closed the permission request modal, but the dApp is listed in the dApps drawer, simply click the "Trash" button and start the process again
+For instance, if you accidentally closed the permission request modal, but the dApp is listed in the dApps drawer, simply click the "Trash" button next to the dApp connection and start the process again
  
 
 
