@@ -3,12 +3,15 @@
 ## What is a multisig contract?
 
 A Multisig (multiple-signature) contract is a smart contract that requires multiple valid signatures to execute actions. <br>
-This is useful for avoiding single points of failure for contracts holding substantial amounts of tez or other tokens. <br>
-Multisigs also divide responsibility for contract execution and key management between multiple authorized parties and prevent that the loss of a single private key leads to an irreversible loss of funds. 
 
-Multisigs behave similarly to implicit accounts, except that they implement an M-of-N requirement. M of N (where M ≤ N, and N ≥ 1) represents the threshold of the wallet, with M being the required number of signatures or keys to execute actions and N being the total number of signatures or keys involved. For instance, a 2 out of 4 multisig requires two out of four possible valid signatures. This means the funds are still retrievable even if two signatures are lost. It also means that the majority of key-holders must agree and sign in order for the contract to execute actions.
+Multisigs behave similarly to implicit accounts, except that they implement an M-of-N requirement. 
+
+M of N (where 1 ≤ M ≤ N) represents the threshold of the wallet, with M being the required number of signatures or keys to execute actions and N being the total number of signatures or keys involved. 
+For instance, a 3 out of 5 multisig requires three out of five possible valid signatures. This means the funds are still retrievable even if two signatures are lost. It also means that the majority of key-holders must agree and sign in order for the contract to execute actions.
 
 All multisig accounts use the same contract code which you can find [here](https://github.com/SamREye/tezos-multisig-managed-onchain/blob/main/contracts/multisig_managed_state.arl).
+
+Multisigs divide responsibility for contract execution and key management between multiple authorized parties. They are also useful for avoiding single points of failure (loss of a single private key) for contracts holding substantial amounts of tez or other tokens.
 
 ## Glossary
 1. Proposer - a person who is:
@@ -31,7 +34,7 @@ All multisig accounts use the same contract code which you can find [here](https
 
 1. A proposer proposes a transaction to be performed on behalf of the Multisig.
 2. Approvers now can approve the transaction.
-2. Once N (threshold) out of M (total amount of approvers) approve the transaction it can be run.
+2. Once M (threshold) out of N (total amount of approvers) approve the transaction it can be run.
 3. Any of the approvers now can execute the transaction. 
 
 The multisig contract currently used in Umami allows the following actions:
@@ -51,11 +54,13 @@ Once the contract has been originated, all approvers will see a new Multisig acc
 **<ins>Note</ins>:** Please make sure to fill it in correctly because you cannot remove a Multisig. Right now, Umami doesn't support any amendments to the **threshold** or the **approvers list** either.
 
 ## How to propose an operation?
-Like with any other implicit operation, just select the Multisig account as the sender. Once you're done, you'll see the proposed operation on the pending operations tab in the Multisig drawer where you can also approve/execute operations depending on their status
+- Like with any other implicit operation, just select the Multisig account as the sender. 
+- Once you're done, you'll see the proposed operation on the pending operations tab in the Multisig drawer where you can also approve/execute operations depending on their status.
+
 <img width="1030" alt="Screenshot 2024-01-31 at 14 14 30" src="https://github.com/trilitech/umami-v2/assets/129749432/df79a498-5fc9-476a-8d24-7b256d73cd25">
 
 ## Current limitations
 As of now, Umami:
-- doesn't support having non-implicit accounts as approvers.
-- doesn't have a way to amend the threshold and the approvers
-- doens't let you remove a Multisig from the list of accounts (or better said hide, because you cannot remove a contract from the blockchain)
+- Doesn't support having non-implicit accounts as approvers.
+- Doesn't have a way to amend the threshold and the approvers.
+- Doesn't let you remove a Multisig from the list of accounts (or better said hide, because you cannot remove a contract from the blockchain).
