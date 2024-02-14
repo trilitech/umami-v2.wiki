@@ -15,15 +15,15 @@ Multisigs divide responsibility for contract execution and key management betwee
 
 ## Glossary
 1. Proposer - a person who is:
-   - listed as one of proposers in the Multisig
-   - proposing a new transaction to be performed
+   - listed as one of proposers in the Multisig,
+   - proposing a new transaction to be performed.
 2. Approver* - a person who is:
-   - listed as one of proposers in the Multisig
+   - listed as one of proposers in the Multisig,
    - can approve proposals.
-3. Threshold - how many approvals should a proposal get before it can be executed. It's always <= amount of approvers
-4. Pending operations - proposed operations which are waiting either to be approved/executed depending on how many approvals it's gotten at the moment
-5. Approval - a contract call which increases the amount of approvals for a pending operation
-6. Execute - a contract call which executes a pending operation (it's disabled until the operation gets enough approvals)
+3. Threshold - how many approvals should a proposal get before it can be executed. It's always <= amount of approvers.
+4. Pending operations - proposed operations which are waiting either to be approved/executed depending on how many approvals it's gotten at the moment.
+5. Approval - a contract call which increases the amount of approvals for a pending operation.
+6. Execute - a contract call which executes a pending operation (it's disabled until the operation gets enough approvals).
 7. Contract Fee Payer** - a person who pays the fee for the Multisig contract origination. Can, but doesn't have to be one of the approvers.
 
 (*) all approvers are also proposers
@@ -38,26 +38,29 @@ Multisigs divide responsibility for contract execution and key management betwee
 3. Any of the approvers now can execute the transaction. 
 
 The multisig contract currently used in Umami allows the following actions:
-- Receiving tez and tokens (FA1.2 and FA2)
-- Transfer tez and tokens (FA1.2 and FA2) owned by the contract
-- Delegate the tez balance owned by the contract
+- Receiving tez and tokens (FA1.2 and FA2).
+- Transfer tez and tokens (FA1.2 and FA2) owned by the contract.
+- Delegate the tez balance owned by the contract.
 
-You can also execute the operations listed above in a **batch**
+You can also execute the operations listed above in a **batch**.
 
 **<ins>Note</ins>:** Receiving tez and tokens does not require the agreement of the multisig approvers, anybody can send assets to the contract.
 
 ## How to create a Multisig?
-Just click the "Create new multisig" button on the accounts page and follow the instructions.
-
-Once the contract has been originated, all approvers will see a new Multisig account on their accounts page. It is loaded automatically. 
+- Click the "Create new multisig" button on the accounts page and follow the instructions.
+- Once the contract has been originated, all approvers will see a new Multisig account on their accounts page. It is loaded automatically. 
 
 **<ins>Note</ins>:** Please make sure to fill it in correctly because you cannot remove a Multisig. Right now, Umami doesn't support any amendments to the **threshold** or the **approvers list** either.
 
 ## How to propose an operation?
 - Like with any other implicit operation, just select the Multisig account as the sender. 
-- Once you're done, you'll see the proposed operation on the pending operations tab in the Multisig drawer where you can also approve/execute operations depending on their status.
+- Once you're done, you'll see the proposed operation on the pending operations tab in the Multisig drawer.
 
+You can also approve/execute operations (depending on their status) from the Multisig drawer.
+<details>
+  <summary>Screenshot of Multisig drawer with pending operations</summary>
 <img width="1030" alt="Screenshot 2024-01-31 at 14 14 30" src="https://github.com/trilitech/umami-v2/assets/129749432/df79a498-5fc9-476a-8d24-7b256d73cd25">
+</details>
 
 ## Current limitations
 As of now, Umami:
