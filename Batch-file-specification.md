@@ -30,7 +30,7 @@ The file format defined herein describes a batch of Tezos operations in the [CSV
 - All transactions listed in the lines of the CSV file form a single batch.
 - If any line does not match a transaction specification, the file and the batch are considered invalid.
 
-### Formal File Specification
+### Formal file specification
 
 ```
 file = transaction *(CRLF transaction) [CRLF]
@@ -46,7 +46,7 @@ COMMA = %x2C
 
 ### Examples of transaction descriptions
 
-#### Simple Tez Transaction
+#### Simple tez transaction
 
 According to the specification's `teztx` definition, the base-token tez transaction requires:
 1. Destination - tz(1|2|3) or KT1 address.
@@ -56,7 +56,7 @@ According to the specification's `teztx` definition, the base-token tez transact
 tz1Z3JYEXYs88wAdaB6WW8H9tSRVxwuzEQz2,1.23456
 ```
 
-#### Token Transaction
+#### Token transaction
 
 According to the specification's `tokentx` definition, a token transaction requires:
 
