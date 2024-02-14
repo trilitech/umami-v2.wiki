@@ -23,15 +23,14 @@ All transactions in the batch are originated from the same account.
 
 The file format defined herein describes a batch of Tezos operations in the [CSV format](https://datatracker.ietf.org/doc/html/rfc4180).
 
-### Batch
+### Batch file description
 
-Batch consists of transaction operations (although sometimes transactions may imply other operations, such as reveals).
+- Batch consists of transaction operations (although sometimes transactions may imply other operations, such as reveals).
+- Each non-empty line in the batch file that meets a transaction specification (described below) represents a transaction.
+- All transactions listed in the lines of the CSV file form a single batch.
+- If any line does not match a transaction specification, the file and the batch are considered invalid.
 
-Each non-empty line in the batch file that meets a transaction specification (described below) represents a transaction.
-
-All transactions listed in the CSV lines of the file form a single batch.
-
-#### Formal File Specification
+### Formal File Specification
 
 ```
 file = transaction *(CRLF transaction) [CRLF]
@@ -45,39 +44,34 @@ tokenid = [0-9]+
 COMMA = %x2C
 ```
 
+### Examples of transaction descriptions
+
 #### Simple Tez Transaction
 
-As per the [specification](#formal-specification)'s `teztx` definition, the base-token tez transaction requires:
-
-1. a tz(1|2|3) or KT1 address as the intended destination; and
-2. the amount of tez to send
-
-#### Token Transaction
-
-As per the [specification](#formal-specification)'s `tokentx` definition, a token transaction requires:
-
-1. a tz(1|2|3) or KT1 address as the intended destination;
-2. the amount of token to send;
-3. the address to the contract that manages the token; and
-4. the token_id of the token within the contract (must be empty for fa1.2 token)
-
-## Batch File Example
+According to the specification's `teztx` definition, the base-token tez transaction requires:
+1. Destination - tz(1|2|3) or KT1 address.
+2. Amount of tez to send.
 
 ```
 tz1Z3JYEXYs88wAdaB6WW8H9tSRVxwuzEQz2,1.23456
-tz1cbGwhSRwNt9XVdSnrqb4kzRyRJNAJrQni,1000,KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton,2
-tz1cbGwhSRwNt9XVdSnrqb4kzRyRJNAJrQni,2000,KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton
 ```
 
-1. TEZ transaction
-    - first field: destination account address
-    - second field: transaction amount
-2. fa2 token transaction
-    - defined by the contract in the third field and the tokenid of the fourth field
-3. fa1.2 token transaction
-    - defined by the contract in the third field
+#### Token Transaction
 
+According to the specification's `tokentx` definition, a token transaction requires:
 
-## Exception Handling
+1. Destination - tz(1|2|3) or KT1 address.
+2. Amount of token to send.
+3. Address of the contract that manages the token.
+4. Token id of the token within the contract (must be empty for fa1.2 token).
 
-If any line does not match a transaction specification, the line, the transaction, the file and the batch are considered invalid.
+##### `fa2` token transaction
+```
+tz1cbGwhSRwNt9XVdSnrqb4kzRyRJNAJrQni,1000,KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton,2
+```
+
+##### `fa1.2` token transaction
+
+```
+tz1cbGwhSRwNt9XVdSnrqb4kzRyRJNAJrQni,2000,KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton
+```
