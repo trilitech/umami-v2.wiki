@@ -13,8 +13,6 @@ Umami app does not support recovering or reseting the password.
 - keep your mnemonic phrases or secret keys stored securely in a separate place from your device
 - remember or store derivation paths you've used to create your accounts
 
-_**Important**: When you change your password, backups created before the change are still encrypted with your old password. To protect your accounts, we recommend deleting old backups and creating new ones after updating your password. This ensures that all your backups are secured with your new password._
-
 ## My password leaked
 If you suspect that your password may have been compromised or leaked, it's imperative to change it as soon as you can to secure your accounts.
 
@@ -22,6 +20,8 @@ If you suspect that your password may have been compromised or leaked, it's impe
 1) Open the "Settings" page.
 2) Click on the "Change Password" menu item.
 3) Follow the instructions on your screen.
+
+_**Important**: When you change your password, backups created before the change are still encrypted with your old password. To protect your accounts, we recommend deleting old backups and creating new ones after updating your password. This ensures that all your backups are secured with your new password._
 
 ## I forgot my password
 Unfortunately, if you forgot your password we cannot assist you to recover it. 
