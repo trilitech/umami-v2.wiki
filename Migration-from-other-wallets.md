@@ -31,6 +31,13 @@ You have an option to export your `secret key`.
 
 4. Copy the secret key to the corresponding field in Umami
 
+#### For `ledger` account
+- Choose for "I already have a wallet" from the onboarding menu. 
+- Select the Ledger option in the onboarding menu and follow the instructions.
+- Ensure you select **m/44'/1729'/0'/0'/?'** as the derivation path (available in the dropdown menu). That way, the ledger account added to Umami uses **m/44'/1729'/0'/0'/0**, matching Galleon's setup. (See details [here](https://discourse.cryptonomic.tech/t/accessing-a-ledger-account/510))
+- Once your Ledger account is accessible in Umami, delegation should also be visible.
+
+
 ## Kukai
 
 1. Simply onboard with the `social` account you use in Kukai 🙂 
